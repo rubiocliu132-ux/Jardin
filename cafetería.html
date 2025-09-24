@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Florería El Jardín Mágico</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lora:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* Estilos generales */
+        body {
+            font-family: 'Lora', serif;
+            margin: 0;
+            padding: 0;
+            background: #f7f2ed;
+            color: #4a4a4a;
+        }
+
+        header {
+            background-color: #5c8b5c;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        header h1 {
+            margin: 0;
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem;
+        }
+
+        .container {
+            padding: 2rem;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        th, td {
+            padding: 1.2rem;
+            border: 1px solid #e1e1e1;
+            text-align: left;
+            vertical-align: middle;
+        }
+
+        th {
+            background-color: #8da38d;
+            color: white;
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+        }
+
+        td[data-label="Descripción"] {
+            font-size: 0.95rem;
+            color: #666;
+        }
+
+        img {
+            width: 120px;
+            height: auto;
+            border-radius: 8px;
+            display: block;
+            margin: auto;
+            border: 2px solid #ddd;
+        }
+
+        /* Estilos responsivos */
+        @media (max-width: 768px) {
+            table, thead, tbody, th, td, tr {
+                display: block;
+            }
+
+            thead {
+                display: none;
+            }
+
+            tr {
+                margin-bottom: 2rem;
+                padding: 1.5rem;
+                background-color: white;
+                border-radius: 10px;
+                border: 1px solid #ddd;
+                box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            }
+
+            td {
+                text-align: right;
+                position: relative;
+                padding-left: 50%;
+            }
+
+            td::before {
+                content: attr(data-label);
+                position: absolute;
+                left: 1rem;
+                font-weight: bold;
+                text-align: left;
+                color: #5c8b5c;
+                font-family: 'Playfair Display', serif;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Florería El Jardín Mágico</h1>
+        <p>Tu lugar para encontrar belleza y frescura en cada flor</p>
+    </header>
+
+    <div class="container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Número</th>
+                    <th>Nombre del producto</th>
+                    <th>Descripción</th>
+                    <th>Imagen del producto</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td data-label="Número">1</td>
+                    <td data-label="Nombre del producto">Rosas Rojas</td>
+                    <td data-label="Descripción">Un clásico atemporal que simboliza el amor y la pasión. Arreglo de 12 rosas frescas.</td>
+                    <td data-label="Imagen del producto"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIy9QpsNJAq_eqZUhyBlXlybnmdmaQK-NcCa_pdOSo3w&s=10" alt="Rosas Rojas"></td>
+                </tr>
+                <tr>
+                    <td data-label="Número">2</td>
+                    <td data-label="Nombre del producto">Lirios Blancos</td>
+                    <td data-label="Descripción">Representan la pureza y la inocencia. Ideal para bodas y eventos especiales.</td>
+                    <td data-label="Imagen del producto"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSV-0wYEcMaJPgfojlItHIYe6jNJqdMCp1Uy8icMnF2dw&s=10" alt="Lirios Blancos"></td>
+                </tr>
+                <tr>
+                    <td data-label="Número">3</td>
+                    <td data-label="Nombre del producto">Girasoles</td>
+                    <td data-label="Descripción">Flores vibrantes que simbolizan la alegría y la vitalidad. Paquete de 5 girasoles.</td>
+                    <td data-label="Imagen del producto"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBPar0L4KtVRBSz8NGQAWy83sfw69k1_Ol-XV6X1moNA&s=10" alt="Girasoles"></td>
+                </tr>
+                <tr>
+                    <td data-label="Número">4</td>
+                    <td data-label="Nombre del producto">Orquídeas Phalaenopsis</td>
+                    <td data-label="Descripción">Una flor exótica y elegante que denota belleza y lujo. Maceta con una orquídea.</td>
+                    <td data-label="Imagen del producto"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6-T3cF3TYECHgQVierdDkZ2D9X4ymb7z162-cvhfdwg&s=10" alt="Orquídeas"></td>
+                </tr>
+                <tr>
+                    <td data-label="Número">5</td>
+                    <td data-label="Nombre del producto">Ramo de Tulipanes</td>
+                    <td data-label="Descripción">Perfectos para cualquier ocasión, simbolizan el amor verdadero. Ramo mixto de 15 tulipanes.</td>
+                    <td data-label="Imagen del producto"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8WfyqdJMtmRjkPvRj-pFHKKaogkOnO4dhkYlCUSjCQg&s=10" alt="Tulipanes"></td>
+                </tr>
+                <tr>
+                    <td data-label="Número">6</td>
+                    <td data-label="Nombre del producto">Margaritas</td>
+                    <td data-label="Descripción">Pequeñas y alegres, representan la inocencia y la lealtad. Ramo de 20 margaritas blancas y amarillas.</td>
+                    <td data-label="Imagen del producto"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQe2sbmEfWrkeGg3W1VEy7nd9Q-JWp-SaBePkH5BPcpw&s=10" alt="Margaritas"></td>
+                </tr>
+                <tr>
+                    <td data-label="Número">7</td>
+                    <td data-label="Nombre del producto">Bonsái Ficus</td>
+                    <td data-label="Descripción">Un árbol en miniatura que aporta serenidad y naturaleza a cualquier espacio. Incluye maceta de cerámica.</td>
+                    <td data-label="Imagen del producto"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQBQHDAQG1UYQSA-t4vmafHHRscCW9pmXy_5J2Z_NEgA&s=10" alt="Bonsái"></td>
+                </tr>
+                <tr>
+                    <td data-label="Número">8</td>
+                    <td data-label="Nombre del producto">Suculentas Variadas</td>
+                    <td data-label="Descripción">Plantas resistentes y de bajo mantenimiento. Paquete de 5 suculentas diferentes en macetas pequeñas.</td>
+                    <td data-label="Imagen del producto"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmrTLv1a48ajV3YRn6wDxvsiOzI25bKC8IjHgpU5eO_A&s=10" alt="Suculentas"></td>
+                </tr>
+                <tr>
+                    <td data-label="Número">9</td>
+                    <td data-label="Nombre del producto">Hortensias Azules</td>
+                    <td data-label="Descripción">Simbolizan gratitud y entendimiento. Un regalo ideal para expresar aprecio.</td>
+                    <td data-label="Imagen del producto"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1RlQBvO3fAScno_9_ifIN2Uz7msdjilcNyxW765LGUg&s=10" alt="Hortensias Azules"></td>
+                </tr>
+                <tr>
+                    <td data-label="Número">10</td>
+                    <td data-label="Nombre del producto">Ramo de Lirios Rosas</td>
+                    <td data-label="Descripción">Combinación de lirios de color rosa, representando la feminidad y el cariño.</td>
+                    <td data-label="Imagen del producto"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRwAtQF3h0T4UONOSDC_-YqtbxMrv2WaOdL3lX2p9bMQQ&s=10" alt="Lirios Rosas"></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>
